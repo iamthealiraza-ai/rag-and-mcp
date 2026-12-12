@@ -1,6 +1,6 @@
 # HCCDA-AI Final Lab 2 — Campus Mart Customer Assistant
 
-Name: [Muhammad Usman]  
+Name: [Ali Raza]  
 Roll number: []  
 Class/Section:[huawei claude Ai]
 
