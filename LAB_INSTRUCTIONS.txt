@@ -1,0 +1,30 @@
+CAMPUS MART ASSISTANT — QUICK LAB GUIDE
+=======================================
+
+1. Keep the supplied data/store_policy.txt unchanged.
+2. Install packages:
+      pip install -r requirements.txt
+3. Make sure Ollama is running, then download:
+      ollama pull qwen3.5:4b
+      ollama pull nomic-embed-text
+4. Open terminal in the supermarket_agent folder.
+5. Run:
+      python agent.py
+6. Check that the five questions print with the expected tool selection.
+7. Capture screenshots of all five question/answer outputs and save them in
+   screenshots/.
+8. Fill in your name, roll number, and class/section in README.md.
+9. Create a PUBLIC GitHub repository named supermarket_agent.
+10. Push the complete folder. Check the public repository in a browser.
+11. Submit the public GitHub repository URL.
+
+IMPORTANT
+---------
+- Run agent.py from this folder so the relative policy file is found.
+- stock_server.py is started automatically by agent.py; do not start a second
+  copy when running the agent.
+- If Ollama connection fails, start Ollama and try again.
+- If a model is missing, run the matching 'ollama pull' command.
+- Never commit .env files, API keys, passwords, or private credentials.
+- Screenshots must be genuine output from your own run; the screenshots folder
+  is intentionally empty until you capture them.

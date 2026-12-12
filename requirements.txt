@@ -1,0 +1,5 @@
+langchain[mcp]
+langchain-text-splitters
+fastmcp
+langchain-ollama
+langchain-google-genai
